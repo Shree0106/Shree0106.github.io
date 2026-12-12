@@ -63,10 +63,10 @@ export function Navbar({ activeSection }: NavbarProps) {
                 key={item.id}
                 href={`#${item.id}`}
                 aria-current={isActive ? 'location' : undefined}
-                className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5] ${
+                className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5] ${
                   isActive
                     ? 'text-white'
-                    : 'text-[#A19DB5] hover:text-white'
+                    : 'text-[#A19DB5] hover:bg-white/[0.04] hover:text-white'
                 }`}
               >
                 {item.label}
@@ -88,7 +88,7 @@ export function Navbar({ activeSection }: NavbarProps) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub profile"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#B69AFF]/15 bg-[#121020]/70 text-[#A19DB5] transition-colors hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#B69AFF]/15 bg-[#121020]/70 text-[#A19DB5] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
           >
             <Github className="h-4 w-4" />
           </a>
@@ -97,13 +97,13 @@ export function Navbar({ activeSection }: NavbarProps) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#B69AFF]/15 bg-[#121020]/70 text-[#A19DB5] transition-colors hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#B69AFF]/15 bg-[#121020]/70 text-[#A19DB5] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
           >
             <Linkedin className="h-4 w-4" />
           </a>
           <a
             href="#contact"
-            className="ml-1 whitespace-nowrap rounded-lg border border-[#8957E5]/50 bg-[#8957E5]/18 px-4 py-2 text-xs font-semibold tracking-wide text-[#E7DDFF] transition-all hover:border-[#B69AFF]/60 hover:bg-[#8957E5]/30 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+            className="ml-1 whitespace-nowrap rounded-lg border border-[#8957E5]/50 bg-[#8957E5]/18 px-4 py-2 text-xs font-semibold tracking-wide text-[#E7DDFF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#B69AFF]/60 hover:bg-[#8957E5]/30 hover:text-white hover:shadow-[0_10px_24px_-10px_rgba(137,87,229,0.65)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
           >
             Get in Touch
           </a>

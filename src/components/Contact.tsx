@@ -110,7 +110,7 @@ export function Contact() {
 
               <a
                 href={`mailto:${PORTFOLIO_PROFILE.email}`}
-                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#8957E5] to-[#7443D3] px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_-10px_rgba(137,87,229,0.7)] transition-all hover:from-[#9666EE] hover:to-[#8252DE] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#8957E5] to-[#7443D3] px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_-10px_rgba(137,87,229,0.7)] transition-all duration-200 hover:-translate-y-0.5 hover:from-[#9666EE] hover:to-[#8252DE] hover:shadow-[0_16px_34px_-10px_rgba(137,87,229,0.85)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
               >
                 <Mail className="h-4 w-4" />
                 Contact via Email
@@ -237,7 +237,7 @@ export function Contact() {
                 </span>
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#8957E5]/60 bg-[#8957E5]/22 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#8957E5]/38 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#8957E5]/60 bg-[#8957E5]/22 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#8957E5]/38 hover:shadow-[0_10px_24px_-10px_rgba(137,87,229,0.65)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
                 >
                   <Send className="h-4 w-4 text-[#B69AFF]" />
                   Open Email Draft

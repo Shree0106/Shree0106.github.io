@@ -35,33 +35,45 @@ export function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
         {/* Left Column: Core Intro */}
         <div className="min-w-0 lg:col-span-7">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#B69AFF]/22 bg-[#131122]/85 px-3.5 py-1.5 backdrop-blur-md">
+          <div className="animate-hero-enter mb-6 inline-flex items-center gap-2 rounded-full border border-[#B69AFF]/22 bg-[#131122]/85 px-3.5 py-1.5 backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-[#8957E5] shadow-[0_0_10px_#8957E5]" />
             <span className="font-mono text-xs font-medium tracking-wide text-[#D8CAFF]">
               {PORTFOLIO_PROFILE.role}
             </span>
           </div>
 
-          <p className="mb-2 text-sm font-medium tracking-wide text-[#B69AFF] sm:text-base">
+          <p
+            style={{ animationDelay: '60ms' }}
+            className="animate-hero-enter mb-2 text-sm font-medium tracking-wide text-[#B69AFF] sm:text-base"
+          >
             {PORTFOLIO_PROFILE.name}
           </p>
 
-          <h1 className="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.45rem] lg:leading-[1.08]">
+          <h1
+            style={{ animationDelay: '120ms' }}
+            className="animate-hero-enter font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.45rem] lg:leading-[1.08]"
+          >
             Building Intelligent Systems.{' '}
-            <span className="bg-gradient-to-r from-[#B69AFF] via-[#8957E5] to-[#D4C2FF] bg-clip-text text-transparent">
+            <span className="hero-gradient-text bg-clip-text text-transparent">
               Creating Real-World Impact.
             </span>
           </h1>
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#A7A3BC] sm:text-lg">
+          <p
+            style={{ animationDelay: '180ms' }}
+            className="animate-hero-enter mt-6 max-w-2xl text-base leading-relaxed text-[#A7A3BC] sm:text-lg"
+          >
             {PORTFOLIO_PROFILE.intro}
           </p>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+          <div
+            style={{ animationDelay: '240ms' }}
+            className="animate-hero-enter mt-8 flex flex-wrap items-center gap-3.5"
+          >
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#8957E5] to-[#7443D3] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_12px_32px_-10px_rgba(137,87,229,0.75)] transition-all hover:translate-y-[-1px] hover:from-[#9666EE] hover:to-[#8252DE] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
+              className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#8957E5] to-[#7443D3] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_12px_32px_-10px_rgba(137,87,229,0.75)] transition-all duration-200 hover:-translate-y-0.5 hover:from-[#9666EE] hover:to-[#8252DE] hover:shadow-[0_16px_38px_-10px_rgba(137,87,229,0.88)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69AFF]"
             >
               View Projects
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -70,7 +82,7 @@ export function Hero() {
             <a
               href={resumeHref}
               download={PORTFOLIO_PROFILE.resumeFilename}
-              className="inline-flex items-center gap-2 rounded-xl border border-[#B69AFF]/25 bg-[#141224]/80 px-5 py-3.5 text-sm font-semibold text-[#F1EEFF] backdrop-blur-md transition-all hover:border-[#8957E5]/60 hover:bg-[#1B1830] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+              className="inline-flex items-center gap-2 rounded-xl border border-[#B69AFF]/25 bg-[#141224]/80 px-5 py-3.5 text-sm font-semibold text-[#F1EEFF] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8957E5]/60 hover:bg-[#1B1830] hover:shadow-[0_12px_28px_-12px_rgba(137,87,229,0.45)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
             >
               <Download className="h-4 w-4 text-[#B69AFF]" />
               Download Resume
@@ -78,12 +90,15 @@ export function Hero() {
           </div>
 
           {/* Social Links & Academic Context */}
-          <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-[#B69AFF]/12 pt-6">
+          <div
+            style={{ animationDelay: '300ms' }}
+            className="animate-hero-enter mt-8 flex flex-wrap items-center gap-4 border-t border-[#B69AFF]/12 pt-6"
+          >
             <a
               href={PORTFOLIO_PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-[#D6D2E8] transition-colors hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-[#D6D2E8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8957E5]/50 hover:bg-white/[0.06] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
             >
               <Github className="h-4 w-4 text-[#B69AFF]" />
               github.com/Shree0106
@@ -93,7 +108,7 @@ export function Hero() {
               href={PORTFOLIO_PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-[#D6D2E8] transition-colors hover:border-[#8957E5]/50 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-[#D6D2E8] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8957E5]/50 hover:bg-white/[0.06] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8957E5]"
             >
               <Linkedin className="h-4 w-4 text-[#B69AFF]" />
               LinkedIn Profile
@@ -106,11 +121,20 @@ export function Hero() {
         </div>
 
         {/* Right Column: Architectural AI Engineering Blueprint Panel */}
-        <div className="min-w-0 lg:col-span-5">
-          <div className="glass-panel relative overflow-hidden rounded-2xl p-6 sm:p-7">
+        <div
+          style={{ animationDelay: '180ms' }}
+          className="animate-hero-enter relative min-w-0 lg:col-span-5"
+        >
+          {/* Softly pulsing purple ambient aura */}
+          <div
+            aria-hidden="true"
+            className="animate-glow-pulse pointer-events-none absolute -inset-4 rounded-3xl bg-[radial-gradient(circle_at_50%_40%,rgba(137,87,229,0.22)_0%,rgba(182,154,255,0.06)_50%,transparent_75%)] blur-2xl"
+          />
+
+          <div className="animate-blueprint-float glass-panel relative overflow-hidden rounded-2xl p-6 sm:p-7">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#8957E5]/20 blur-2xl"
+              className="animate-glow-pulse pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#8957E5]/25 blur-2xl"
             />
 
             <div className="mb-5 flex items-center justify-between border-b border-[#B69AFF]/12 pb-4">
@@ -133,7 +157,7 @@ export function Hero() {
             </div>
 
             <div className="space-y-3">
-              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5">
+              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#8957E5]/45 hover:bg-[#131122]/90 hover:shadow-[0_12px_28px_-14px_rgba(137,87,229,0.45)]">
                 <div className="flex items-center gap-2.5">
                   <Sparkles className="h-4 w-4 shrink-0 text-[#B69AFF]" />
                   <span className="text-xs font-semibold text-white">
@@ -146,7 +170,7 @@ export function Hero() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5">
+              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#8957E5]/45 hover:bg-[#131122]/90 hover:shadow-[0_12px_28px_-14px_rgba(137,87,229,0.45)]">
                 <div className="flex items-center gap-2.5">
                   <Bot className="h-4 w-4 shrink-0 text-[#B69AFF]" />
                   <span className="text-xs font-semibold text-white">
@@ -159,7 +183,7 @@ export function Hero() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5">
+              <div className="rounded-xl border border-white/8 bg-[#0D0C18]/80 p-3.5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#8957E5]/45 hover:bg-[#131122]/90 hover:shadow-[0_12px_28px_-14px_rgba(137,87,229,0.45)]">
                 <div className="flex items-center gap-2.5">
                   <Layers className="h-4 w-4 shrink-0 text-[#B69AFF]" />
                   <span className="text-xs font-semibold text-white">
