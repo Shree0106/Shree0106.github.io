@@ -6,7 +6,7 @@ A modern, responsive static portfolio built with **React**, **TypeScript**, **Vi
 
 1. **Email Address**: Update `email` and set `emailIsPlaceholder: false` in `src/data/portfolio.ts`.
 2. **Resume PDF**: Replace `public/Shrinivas_Pampatwar_Resume.pdf` with your final resume PDF (keep the same filename or update `resumeFilename` in `src/data/portfolio.ts`).
-3. **Experience Dates & Status**: Update `EXPERIENCE_ITEMS` in `src/data/portfolio.ts` once your Yanisa internship timeline is finalized.
+3. **Experience**: Update `EXPERIENCE_ITEMS` in `src/data/portfolio.ts` as you add new roles or projects.
 4. **Project Links**: Add repository or deployment URLs to `FEATURED_PROJECTS` in `src/data/portfolio.ts` as they become public.
 
 ## Local Development

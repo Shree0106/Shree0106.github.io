@@ -27,13 +27,9 @@ export interface Project {
 
 export interface ExperienceItem {
   id: string;
-  role: string;
-  company: string;
-  status: string;
-  period?: string;
+  title: string;
   summary: string;
   focusAreas: string[];
-  editableNote?: string;
 }
 
 export const PORTFOLIO_PROFILE = {
@@ -205,18 +201,16 @@ export const FEATURED_PROJECTS: Project[] = [
 
 export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
-    id: 'yanisa-gtm-ai',
-    role: 'GTM AI Engineer Intern',
-    company: 'Yanisa',
-    status: 'Selected',
+    id: 'independent-ai-engineering',
+    title: 'Independent AI Engineering Projects',
     summary:
-      'Selected as a GTM AI Engineer Intern at Yanisa, focusing on applying Generative AI, LLMs, and intelligent automation to real-world go-to-market and business operations workflows.',
+      'Developing practical AI applications involving Generative AI, Retrieval-Augmented Generation (RAG), LLM integrations, intelligent automation, backend APIs, and database-driven systems.',
     focusAreas: [
-      'Artificial Intelligence',
-      'Business Operations',
-      'Automation',
-      'APIs & Integrations',
-      'LLMs & AI Agents',
+      'Generative AI & LLMs',
+      'Retrieval-Augmented Generation (RAG)',
+      'AI Agents & Automation',
+      'Backend Development & APIs',
+      'Database Integration',
     ],
   },
 ];
